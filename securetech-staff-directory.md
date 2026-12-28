@@ -107,10 +107,4 @@ J'ai surtout retenu qu'une ressource masquée dans une interface n'est pas néce
 
 ## 9. Flag obtenu
 
-À l'issue de l'analyse de la page `/staff-directory`, le flag suivant a été découvert :
-
-```text
-ThunderCipher{h1dd3n_1n_pl41n_s1ght}
-```
-
 **Challenge résolu !**
